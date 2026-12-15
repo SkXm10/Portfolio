@@ -32,7 +32,3 @@ portfolio.css    all styles (the colors are at the top, in :root)
 script.js        translations, theme switch, menu and scroll effects
 profile.png      my photo
 ```
-
-## About how it was made
-
-I built this website with the help of AI while I learn web development, and I'm studying how the code works.
