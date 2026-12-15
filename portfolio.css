@@ -312,64 +312,53 @@ h2 em {
 
 .portrait-frame {
     position: relative;
-    width: min(76%, 360px);
-    height: 390px;
+    width: min(80%, 380px);
+    height: 100%;
     z-index: 2;
-    display: grid;
-    place-items: center
+    display: flex;
+    align-items: flex-end;
+    justify-content: center
 }
 
-.portrait-frame:after {
-    content: "";
-    position: absolute;
-    inset: 12px -10px -8px 14px;
-    border: 1px solid rgba(255, 138, 69, .65);
-    border-radius: 46% 46% 18px 18px;
-    transform: rotate(4deg);
-    z-index: -1
-}
-
-.portrait-placeholder {
+.portrait-photo {
     width: 100%;
     height: 100%;
-    border-radius: 46% 46% 18px 18px;
-    background: linear-gradient(145deg, #292d36, #17191f 65%);
-    border: 1px solid var(--line);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    box-shadow: var(--shadow);
-    color: var(--muted);
-    text-align: center
+    object-fit: contain;
+    object-position: center bottom;
+    transform: scale(1.2);
+    transform-origin: center bottom;
+    filter: drop-shadow(0 12px 28px rgba(0, 0, 0, .5));
+    /* fades the bottom edge into the dark background */
+    -webkit-mask-image: linear-gradient(#000 85%, transparent);
+    mask-image: linear-gradient(#000 85%, transparent)
 }
 
-.portrait-placeholder strong {
-    font-size: 11px;
-    letter-spacing: 2px;
-    color: var(--text)
-}
-
-.portrait-placeholder small {
-    font-size: 10px
-}
-
+/* Glowing ring behind */
 .orbit {
     position: absolute;
-    border: 1px solid rgba(255, 138, 69, .45);
+    width: 480px;
+    height: 130px;
+    border: 2px solid var(--accent);
     border-radius: 50%;
-    width: 490px;
-    height: 145px;
-    transform: rotate(-24deg);
+    transform: translateY(70px) rotate(-14deg);
+    box-shadow: 0 0 14px rgba(255, 138, 69, .75), inset 0 0 12px rgba(255, 138, 69, .45);
     z-index: 1
 }
 
+/* Bigger, faint ring */
 .orbit-two {
-    width: 440px;
-    height: 210px;
-    transform: rotate(28deg);
-    border-color: rgba(255, 255, 255, .12)
+    width: 560px;
+    height: 190px;
+    border-width: 1px;
+    border-color: rgba(255, 138, 69, .35);
+    box-shadow: none;
+    transform: translateY(70px) rotate(-22deg)
+}
+
+/* Same ring again, but only its lower half sits IN FRONT */
+.orbit-front {
+    z-index: 3;
+    clip-path: inset(50% -30px -30px -30px)
 }
 
 .code-window {
