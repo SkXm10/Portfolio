@@ -991,14 +991,15 @@ h2 em {
     min-height: 90px;
     border-top: 1px solid var(--line);
     padding: 22px max(5.2vw, 24px);
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    justify-content: space-between;
     gap: 20px
 }
 
 .footer .brand {
-    font-size: 14px
+    font-size: 14px;
+    justify-self: start
 }
 
 .footer .brand-mark {
@@ -1010,6 +1011,15 @@ h2 em {
     font-size: 10px;
     color: var(--muted);
     margin: 0
+}
+
+.footer p {
+    text-align: center;
+    line-height: 1.8
+}
+
+.back-top {
+    justify-self: end
 }
 
 .back-top:hover {
@@ -1239,6 +1249,7 @@ h2 em {
 
     .footer {
         padding: 22px;
+        display: flex;
         flex-wrap: wrap
     }
 

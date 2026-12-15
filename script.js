@@ -55,6 +55,8 @@ const translations = {
 
     educationEyebrow: "MY LEARNING JOURNEY",
     educationTitle: "Learning today, <em>growing tomorrow.</em>",
+    plusTwoCourse: "+2 in Computer Science, Nepal",
+    completed: "Completed",
     courseName: "Information Processing Course",
     eduName: "Tokyo Technical College (TTC)",
     currentlyStudying: "Currently studying",
@@ -133,6 +135,8 @@ const translations = {
 
     educationEyebrow: "学習の歩み",
     educationTitle: "今日学び、<em>明日成長する。</em>",
+    plusTwoCourse: "+2課程（コンピュータサイエンス専攻）、ネパール",
+    completed: "修了",
     courseName: "情報処理科",
     eduName: "TTC（東京テクニカルカレッジ）",
     currentlyStudying: "在学中",
